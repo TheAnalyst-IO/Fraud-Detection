@@ -1,0 +1,136 @@
+<USER_REQUEST>
+# PROJECT ENHANCEMENT: FRAUDVISION AI — BANK-STYLE TRANSACTION MONITORING
+
+Work directly in the existing `C:\Fraud Detection` project.
+
+Act as a senior full-stack developer, Python ML engineer, database designer, and financial fraud-monitoring system architect.
+
+Upgrade the existing FraudVision AI application into an academic Bank-Style Transaction Monitoring and Fraud Investigation Prototype.
+
+Do not rebuild the existing machine learning project.
+
+Preserve:
+- Random Forest
+- SVC
+- KNN
+- Logistic Regression
+- Existing prediction pipelines
+- Existing validation and test metrics
+- Existing model artifacts
+- Existing financial-security visual design
+- Existing animated processing and prediction result components where they work correctly
+
+The aim is to add a realistic staff workflow, customer profiles, transaction queue, transaction scanning, rule-based risk indicators, watchlist, and analyst feedback.
+
+IMPORTANT: This is an academic simulation. Do not claim live bank connectivity, access to actual customer accounts, actual RBI fraud databases, or production banking security.
+
+## PHASE 1: STAFF LOGIN
+
+Create a professional staff login page.
+
+Support two demo roles:
+
+1. Administrator
+   - Manage demo staff accounts.
+   - View transactions.
+   - Manage the demo suspicious-recipient watchlist.
+   - View performance and audit history.
+
+2. Fraud Analyst
+   - View incoming transactions.
+   - Open customer profiles.
+   - Scan transactions.
+   - Investigate alerts.
+   - Submit investigation feedback.
+
+Use a secure local demonstration authentication approach.
+
+Requirements:
+- Store password hashes, never plaintext passwords.
+- Use environment variables or protected configuration for secret values.
+- Use session-based login.
+- Provide logout.
+- Restrict features according to role.
+- Do not present the demo authentication as production bank-grade security.
+- Never expose demo account passwords in the application UI.
+
+## PHASE 2: TRANSACTION MONITORING HOME PAGE
+
+After login, show the transaction monitoring das
+<truncated 7842 bytes>
+ Fraud Watchlist.
+5. Model Insights.
+6. Staff Management (Administrator only).
+
+Keep the interface clean and responsive.
+
+Do not fill screens with dense technical paragraphs.
+
+Ensure the primary workflow is:
+
+Staff Login
+→ Transaction Monitor
+→ Select Transaction
+→ Customer & Transaction Details
+→ Scan Transaction
+→ ML + Rule Analysis
+→ Investigation Decision
+→ Feedback Saved.
+
+## PHASE 12: TESTING
+
+Test:
+- Login and logout.
+- Role-based access.
+- Transaction filtering by type.
+- Transaction detail routing.
+- Customer profile mapping.
+- Real ML inference.
+- Rule-engine results.
+- Watchlist matching.
+- Invalid inputs.
+- Investigation status updates.
+- Feedback persistence.
+- Audit logging.
+- Database integrity.
+- Existing model artifacts.
+- Existing batch CSV functionality.
+- Existing model metrics.
+
+Run:
+
+`python -m compileall src tests train_model.py app.py`
+
+`pytest -v`
+
+Launch the application and test the entire workflow in the browser.
+
+Never claim that demo customer data is real. Never use synthetic records as verified live fraud cases.
+
+## FINAL REPORT
+
+Provide:
+- Files created and modified.
+- Database schema.
+- Staff roles.
+- Transaction-monitor workflow.
+- Model and rule-engine behavior.
+- Demonstration credentials handling (without exposing real secrets).
+- Actual tests executed.
+- Remaining limitations.
+
+Implement Phase 1 fully before attempting optional online-learning features.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-10T22:25:38+05:30.
+
+The user's current state is as follows:
+Active Document: c:\Fraud Detection\data\sample_transactions.csv (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1
+Other open documents:
+- c:\Fraud Detection\README.md (LANGUAGE_UNSPECIFIED)
+- c:\Fraud Detection\scratch\test_component.py (LANGUAGE_UNSPECIFIED)
+- c:\Fraud Detection\scratch\run_visual_verification.py (LANGUAGE_UNSPECIFIED)
+- c:\Fraud Detection\scratch\test_click.py (LANGUAGE_UNSPECIFIED)
+- c:\Fraud Detection\src\model_training.py (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>

@@ -1,0 +1,28 @@
+{
+  "selected_model": "random_forest",
+  "selection_criterion": "Highest PR_AUC on independent validation partition (unbiased model selection)",
+  "features": [
+    "step",
+    "type",
+    "amount"
+  ],
+  "random_seed": 42,
+  "metrics_file": "C:\\Fraud Detection\\models\\model_metrics.json",
+  "dataset_filename": "PS_20174392719_1491204439457_log.csv",
+  "total_source_rows": 6362620,
+  "source_fraud_prevalence_pct": 0.129082,
+  "train_rows": 100000,
+  "train_fraud_cases": 5717,
+  "train_fraud_prevalence_pct": 5.717,
+  "val_rows": 100000,
+  "val_fraud_cases": 123,
+  "val_fraud_prevalence_pct": 0.123,
+  "test_rows": 300000,
+  "test_fraud_cases": 398,
+  "test_fraud_prevalence_pct": 0.1327,
+  "knn_training_rows": 10000,
+  "total_elapsed_pipeline_seconds": 204.25,
+  "evaluation_sampling_integrity": "3-way independent partitioning (Train/Val/Test) with validation-based model selection and natural held-out test evaluation",
+  "model_selection_unbiased": true,
+  "svc_training_rows": 5000
+}
